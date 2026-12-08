@@ -1,35 +1,31 @@
 # Caleb Niednagel
 
-**I deploy AI agent systems at PEAK, with a person on every send, spend, and publish.**
+**I deploy AI agents into live business operations, with a person approving every send, spend, and publish.**
 
-Chief AI Officer at PEAK, a premium DTC ecommerce brand with about $50M in revenue. Denver, Colorado.
+Chief AI Officer at PEAK, a premium DTC ecommerce brand. Denver, Colorado. Open to AI ops, AI product, and deployment / solutions roles at early-stage and YC startups.
 
-- **7 agents**, with hundreds of skills, workflows, and cron automations, across sales/support, operations, content, data, and outreach.
-- **10 employees do the work of 40.**
-- **Agents draft. Humans approve.** Sends, spend, signing, and publishing wait for an explicit yes, one ask at a time.
+## What I do
+
+- **Design and run multi-agent systems.** A 7-agent fleet with hundreds of skills, workflows, and cron automations across sales/support, operations, content, data, and outreach.
+- **Build the guardrails.** Agents draft; humans approve. Every action is classed ship, gate, or never, and gated asks reach a person one at a time.
+- **Ship hands-on with AI coding agents.** Cursor and Claude Code for product builds, Cloudflare for deploys, Supabase for data and auth.
 
 ## Selected work
 
-- **[agent-fleet](https://github.com/clebidk/agent-fleet)** — How the 7-agent org runs a DTC company: roles, skills, routines, approval gates, send-identity locks, and memory. Public write-up. Code and company data stay private.
-- **scottie** — Private, demo on request. One ad in; sourced landing, listicle, and comparison pages out. A claims gate blocks any sentence the brand can't source. Budget caps and a human approval step.
-- **SNOVO** — Private, demo on request. A Strava-style app for skiers.
-
-## Shipped at PEAK
-
-- Led the homepage redesign, benchmarked against Peloton, Oura, and Eight Sleep, and shipped it with AI coding agents and Cloudflare deploys.
-- Built and helped launch the rebrand.
-- Conversion funnels, SMS lead capture, product quizzes, and support drafting, wired into Shopify, Klaviyo, GoHighLevel, Gorgias, Slack, and Google Workspace.
+- **[agent-fleet](https://github.com/clebidk/agent-fleet)**: public write-up of how the 7-agent org runs a DTC company. Roles, skills, routines, approval gates, send-identity locks, and memory. Code and company data stay private.
+- **SNOVO** (private): a Strava-style iOS app for skiers and snowboarders, built with Expo / React Native and Supabase.
+- **scottie** (private, demo on request): turns one ad into landing, listicle, and comparison pages. A claims gate blocks any sentence the brand can't source.
+- **At PEAK**: led the homepage redesign and helped launch the rebrand. Built conversion funnels, SMS lead capture, product quizzes, and support drafting on Shopify, Klaviyo, GoHighLevel, and Gorgias.
 
 ## Stack
 
-`Python` · `Claude / LLM APIs` · `Cursor & AI coding agents` · `Shopify` · `Cloudflare` · `Jinja` · `Flask` · `pytest` · `Klaviyo` · `GoHighLevel` · `Gorgias` · `Slack` · `Google Workspace`
+`AI agents & LLM workflows` · `Cursor & Claude Code` · `Python` · `TypeScript` · `Expo / React Native` · `Supabase (Postgres, auth)` · `Cloudflare` · `pytest` · `Shopify` · `Klaviyo` · `GoHighLevel` · `Gorgias` · `Slack` · `Google Workspace`
 
-## Before PEAK
+## Background
 
-- NCAA Division I cross country and track athlete. CU Boulder, B.S. in Business (Real Estate & Marketing).
-- Director of Investor Relations and Project Manager in real estate development.
-- Founder of a real estate holding company with assets in California and Colorado.
+- NCAA Division I cross country and track. CU Boulder, B.S. in Business (Real Estate & Marketing).
+- Director of Investor Relations and Project Manager in real estate development. Founder of a real estate holding company with assets in California and Colorado.
 
-## Contact
+## Links
 
-**caleb.niednagel@gmail.com** · [LinkedIn](https://linkedin.com/in/caleb-niednagel) · [calebniednagel.com](https://calebniednagel.com)
+[calebniednagel.com](https://calebniednagel.com) · [LinkedIn](https://www.linkedin.com/in/caleb-niednagel/)
